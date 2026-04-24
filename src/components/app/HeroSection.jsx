@@ -1,3 +1,5 @@
+import { easeInOut, motion } from "motion/react"
+
 function HeroSection({ title, children, className, ref }) {
   return (
     <section
@@ -8,15 +10,23 @@ function HeroSection({ title, children, className, ref }) {
         min-h-screen w-full 
         px-4 md:px-8 lg:px-12 
         border-b border-zinc-200 dark:border-zinc-800 
-        transition-all duration-500
+        global-transition
       `}
     >
       {title && (
         <div className="text-center">
-          <h2 className='text-3xl md:text-4xl font-bold tracking-wide text-zinc-900 dark:text-zinc-100 uppercase'>
+          <motion.h2
+            initial={{ x: 100, opacity: 0 }}
+            animate={{ x: 0, opacity: 1 }}
+            transition={{ duration: 0.6, ease: easeInOut }}
+            className='text-3xl md:text-4xl font-bold tracking-wide text-zinc-900 dark:text-zinc-100 uppercase'>
             {title}
-          </h2>
-          <div className="mt-4 h-1.5 w-12 bg-zinc-900 dark:bg-zinc-100 mx-auto rounded-full" />
+          </motion.h2>
+          <motion.div
+            initial={{ x: -100, opacity: 0 }}
+            animate={{ x: 0, opacity: 1 }}
+            transition={{ duration: 0.6, ease: easeInOut }}
+            className="mt-4 h-1.5 w-12 bg-zinc-900 dark:bg-zinc-100 mx-auto rounded-full" />
         </div>
       )}
       {children}

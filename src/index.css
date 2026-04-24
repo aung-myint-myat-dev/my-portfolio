@@ -5,3 +5,8 @@
 @theme {
     --font-nunito: "Nunito", sans-serif;
 }
+
+.global-transition {
+    transition: all;
+    transition-duration: 0.2s;
+}

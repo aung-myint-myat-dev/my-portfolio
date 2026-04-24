@@ -17,7 +17,7 @@ function Header() {
   ];
 
   return (
-    <header className='fixed top-0 left-0 z-50 w-full flex items-center justify-between h-16 px-4 md:px-8 lg:px-12 bg-zinc-50 dark:bg-zinc-950 transition-all duration-300'>
+    <header className='fixed top-0 left-0 z-50 w-full flex items-center justify-between h-16 px-4 md:px-8 lg:px-12 bg-zinc-50 dark:bg-zinc-950 global-transition'>
       <Link to="/" className='text-xl sm:text-2xl lg:text-3xl font-[600]'>port.me</Link>
 
       <nav className='md:flex items-center gap-8 hidden'>
@@ -37,7 +37,7 @@ function Header() {
                 <span className="relative z-10">{link.name}</span>
 
                 {isActive && (
-                  <span className="absolute inset-x-0 -bottom-1 h-0.5 bg-zinc-950 dark:bg-zinc-50 rounded-full transition-all duration-500" />
+                  <span className="absolute inset-x-0 -bottom-1 h-0.5 bg-zinc-950 dark:bg-zinc-50 rounded-full transition-all duration-300" />
                 )}
                 <span className="absolute inset-0 rounded-md bg-zinc-100 dark:bg-zinc-800/50 scale-75 opacity-0 transition-all duration-300 group-hover:scale-100 group-hover:opacity-100 z-0" />
               </>
@@ -48,7 +48,7 @@ function Header() {
 
       <button
           onClick={toggleMode}
-          className='group hidden relative size-10 rounded-full bg-zinc-100 dark:bg-zinc-900 md:flex items-center justify-center transition-all active:scale-90 hover:ring-4 hover:ring-zinc-100 dark:hover:ring-zinc-800'
+          className='group hidden relative size-10 rounded-full bg-zinc-100 dark:bg-zinc-900 md:flex items-center justify-center global-transition active:scale-90 hover:ring-4 hover:ring-zinc-100 dark:hover:ring-zinc-800'
         >
           {mode === 'light' ? (
             <Icon icon={MoonIcon} className="text-zinc-900 transition-transform group-hover:-rotate-12" />

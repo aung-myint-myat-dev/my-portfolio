@@ -34,12 +34,12 @@ function Drawer() {
     <div
       ref={drawerRef}
       className={`fixed top-0 right-0 h-screen z-50 w-[80%] sm:w-[350px] 
-    bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl
-    border-l border-zinc-200 dark:border-zinc-800
-    shadow-[-20px_0_50px_-10px_rgba(0,0,0,0.1)] dark:shadow-none
-    transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]
-    ${isOpen ? 'translate-x-0' : 'translate-x-full pointer-events-none'} 
-    flex flex-col p-6 rounded-tl-[2.5rem] md:hidden`}
+      bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl
+      border-l border-zinc-200 dark:border-zinc-800
+      shadow-[-20px_0_50px_-10px_rgba(0,0,0,0.1)] dark:shadow-none
+      transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]
+      ${isOpen ? 'translate-x-0' : 'translate-x-full pointer-events-none'} 
+      flex flex-col p-6 rounded-tl-[2.5rem] md:hidden`}
     >
       {/* Theme Toggle Header */}
       <div className='flex items-center justify-between mb-10'>
@@ -80,7 +80,7 @@ function Drawer() {
       </nav>
 
       {/* Divider & Socials */}
-      <div className='mt-auto pt-8 border-t border-zinc-100 dark:border-zinc-900 space-y-6'>
+      <div className='mt-auto pt-8 border-t border-zinc-100 dark:border-zinc-900 space-y-6 global-transition'>
         <div className='flex items-center justify-around'>
           {[
             { icon: GitHubIcon, href: "https://github.com/aung-myint-myat-dev" },

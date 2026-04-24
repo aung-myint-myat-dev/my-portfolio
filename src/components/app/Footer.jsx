@@ -13,7 +13,7 @@ function Footer() {
   ];
 
   return (
-    <footer className='border-t border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 transition-all duration-300'>
+    <footer className='border-t border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 global-transition'>
       <div className='max-w-7xl mx-auto px-6 py-12 md:py-20'>
 
         {/* Main Content Grid */}
@@ -70,7 +70,7 @@ function Footer() {
                   href={social.href}
                   aria-label={social.label}
                   target='_blank'
-                  className="p-2 rounded-lg bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white hover:border-zinc-400 dark:hover:border-zinc-600 transition-all duration-300"
+                  className="p-2 rounded-lg bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white hover:border-zinc-400 dark:hover:border-zinc-600 global-transition"
                 >
                   <Icon icon={social.icon} className="text-xl" />
                 </a>
@@ -81,7 +81,7 @@ function Footer() {
         </div>
 
         {/* Bottom Bar (Copyright) */}
-        <div className='mt-16 pt-8 border-t border-zinc-100 dark:border-zinc-900 flex flex-col md:flex-row justify-between items-center gap-4 text-center'>
+        <div className='mt-16 pt-8 border-t border-zinc-100 dark:border-zinc-900 flex flex-col md:flex-row justify-between items-center gap-4 text-center global-transition'>
           <p className='text-[10px] md:text-xs font-medium uppercase tracking-widest text-zinc-400'>
             &copy; {new Date().getFullYear()} Aung Myint Myat. All rights reserved.
           </p>
@@ -89,7 +89,6 @@ function Footer() {
             <span className="text-[10px] text-zinc-400 italic">Built with React</span>
           </div>
         </div>
-
       </div>
     </footer>
   )

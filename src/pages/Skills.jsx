@@ -16,7 +16,8 @@ import MySQLSVG from '@assets/skill-svg/mysql-svgrepo-com.svg'
 import GitHubSVG from '@assets/skill-svg/github-142-svgrepo-com.svg'
 import ViteSVG from '@assets/skill-svg/vite-svgrepo-com.svg'
 import PostManSVG from '@assets/skill-svg/postman-icon-svgrepo-com.svg'
-import AlpineSVG from '@assets/skill-svg/alpinejs.svg' 
+import AlpineSVG from '@assets/skill-svg/alpinejs.svg'
+import { easeInOut, motion } from 'motion/react';
 
 function Skills() {
   const skillTopRef = useRef(null);
@@ -49,7 +50,7 @@ function Skills() {
     {
       title: "Tools & DevOps",
       skills: [
-        { name: "Git", level: "Intermediate", svg: GitHubSVG},
+        { name: "Git", level: "Intermediate", svg: GitHubSVG },
         { name: "Vite", level: "Intermediate", svg: ViteSVG },
         { name: "Postman", level: "Strong", svg: PostManSVG },
       ]
@@ -59,28 +60,41 @@ function Skills() {
   return (
     <>
       <SEO title="Skills" />
-      <HeroSection title="Are you looking for these!">
+      <HeroSection
+        title="Are you looking for these!">
         {/* Subtitle */}
-        <p className='text-base md:text-lg max-w-5xl text-center leading-relaxed tracking-normal text-zinc-600 dark:text-zinc-400 font-medium'>
+        <motion.p
+          initial={{ x: 50, opacity: 0 }}
+          animate={{ x: 0, opacity: 1 }}
+          transition={{ duration: 0.6, ease: easeInOut }}
+          className='text-base md:text-lg max-w-5xl text-center leading-relaxed tracking-normal text-zinc-600 dark:text-zinc-400 font-medium'>
           To be honest, I only completed middle school, but my passion for programming led me to discover Web Development through HTML and CSS.Over the course of my self-directed learning journey, I have built a solid foundation and gained expertise in the following technical skills.
-        </p>
+        </motion.p>
 
         {/* Status Count */}
-        <div className='group py-2 px-5 flex items-center gap-3 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-800 dark:text-zinc-200 shadow-md rounded-full transition-all duration-300 hover:border-zinc-400 dark:hover:border-zinc-600 w-max'>
+        <motion.div
+          initial={{ y: 50, opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{ duration: 0.6, ease: easeInOut }}
+          className='group py-2 px-5 flex items-center gap-3 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-800 dark:text-zinc-200 shadow-md rounded-full hover:border-zinc-400 dark:hover:border-zinc-600 w-max'>
           <span className='text-lg font-black tracking-tighter'>10 +</span>
-          <div className='w-[1px] h-4 bg-zinc-300 dark:bg-zinc-700' /> {/* Vertical Line divider */}
+          <div className='w-[1px] h-4 bg-zinc-300 dark:bg-zinc-700 global-transition' /> {/* Vertical Line divider */}
           <Icon icon={CodeBracketIcon} className='text-xl group-hover:scale-110 transition-transform' />
           <span className='text-xs uppercase font-bold tracking-widest opacity-70'>Skills & Level</span>
-        </div>
+        </motion.div>
 
         {/* Button Scroll Down */}
-        <button onClick={scrollToSkillTop} className='absolute bottom-8 left-[50%] translate-x-[-50%] animate-pulse hover:animate-none'>
+        <button
+          onClick={scrollToSkillTop}
+          className='absolute bottom-8 left-[50%] translate-x-[-50%] animate-pulse hover:animate-none'>
           <Icon icon={ArrowDownCircleIcon} size="size-12" />
         </button>
       </HeroSection>
 
 
-      <Section ref={skillTopRef} title="My Skill Sets">
+      <Section
+        ref={skillTopRef}
+        title="My Skill Sets">
         {/* Header Section */}
         <div className="mb-16 text-center md:text-left">
           <p className="text-zinc-500 dark:text-zinc-400 max-w-2xl text-center">
@@ -93,18 +107,21 @@ function Skills() {
         <div className="grid gap-12">
           {skillCategories.map((category) => (
             <div key={category.title} className="space-y-6">
-              <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-zinc-400 border-b border-zinc-100 dark:border-zinc-800 pb-2">
+              <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-zinc-400 border-b border-zinc-100 dark:border-zinc-800 pb-2 global-transition">
                 {category.title}
               </h3>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
                 {category.skills.map((skill) => (
-                  <div
+                  <motion.div
+                    initial={{ opacity: 0 }}
+                    whileInView={{ opacity: 1 }}
+                    transition={{ duration: 0.3 }}
                     key={skill.name}
-                    className="group p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-100 dark:border-zinc-800 transition-all duration-300 hover:bg-white dark:hover:bg-zinc-900 hover:shadow-xl hover:shadow-zinc-200/50 dark:hover:shadow-none hover:-translate-y-1"
+                    className="group p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-100 dark:border-zinc-800 global-transition hover:bg-white dark:hover:bg-zinc-900 hover:shadow-xl hover:shadow-zinc-200/50 dark:hover:shadow-none hover:-translate-y-1"
                   >
                     <div className="flex flex-col items-center gap-3">
-                      <img src={skill.svg} alt="" className="size-10 grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-110" />
+                      <img src={skill.svg} alt="svg" className="size-10 grayscale group-hover:grayscale-0 global-transition transform group-hover:scale-110" />
                       <div className="text-center">
                         <p className="text-sm font-bold text-zinc-900 dark:text-zinc-100">{skill.name}</p>
                         <span className="text-[10px] font-medium text-zinc-400 uppercase tracking-tighter">
@@ -112,7 +129,7 @@ function Skills() {
                         </span>
                       </div>
                     </div>
-                  </div>
+                  </motion.div>
                 ))}
               </div>
             </div>

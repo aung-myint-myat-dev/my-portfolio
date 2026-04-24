@@ -11,7 +11,7 @@ function AppLayout({ title }) {
     return (
         <ThemeProvider>
             <DrawerProvider>
-                <div className='min-h-screen bg-zinc-50 dark:bg-zinc-950 text-zinc-950 dark:text-zinc-50 font-nunito transition-colors duration-300'>
+                <div className='min-h-screen bg-zinc-50 dark:bg-zinc-950 text-zinc-950 dark:text-zinc-50 font-nunito global-transition'>
                     <Header />
                     <Drawer />
                     <main>

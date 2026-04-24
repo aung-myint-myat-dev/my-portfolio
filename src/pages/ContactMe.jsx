@@ -3,6 +3,7 @@ import Section from '../components/app/Section'
 import SEO from '../components/app/SEO'
 import { GitHubIcon, TelegramIcon, ViberIcon, WhatsappIcon, EnvelopeIcon, YoutubeIcon } from '../components/icons/Index';
 import Icon from '../components/icons/Icon';
+import { easeInOut, motion } from 'motion/react';
 
 function ContactMe() {
 
@@ -21,24 +22,32 @@ function ContactMe() {
       <Section title="Contact me">
         <div className="relative z-10 text-center space-y-12 max-w-4xl">
           {/* Title Group */}
-          <div className="space-y-4">
+          <motion.div
+            initial={{ x: 50, opacity: 0 }}
+            animate={{ x: 0, opacity: 1 }}
+            transition={{ duration: 0.6, ease: easeInOut }}
+            className="space-y-4">
             <h1 className="text-4xl md:text-5xl font-black tracking-wider text-zinc-900 dark:text-zinc-100">
               GET IN TOUCH.
             </h1>
             <p className="text-zinc-500 dark:text-zinc-400 text-sm md:text-lg max-w-md mx-auto leading-relaxed">
               I'm currently looking for new opportunities. My inbox is always open.
             </p>
-          </div>
+          </motion.div>
 
           {/* Social Icons Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
+          <motion.div
+            initial={{ y: -50, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.6, ease: easeInOut }}
+            className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
             {socialLinks.map((social) => (
               <a
                 key={social.name}
                 href={social.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`group flex items-center gap-4 p-4 md:p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-900/50 transition-all duration-300 hover:bg-white dark:hover:bg-zinc-900 hover:shadow-2xl hover:shadow-zinc-200/50 dark:hover:shadow-none hover:-translate-y-2`}
+                className={`group flex items-center gap-4 p-4 md:p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-900/50 global-transition hover:bg-white dark:hover:bg-zinc-900 hover:shadow-2xl hover:shadow-zinc-200/50 dark:hover:shadow-none hover:-translate-y-2`}
               >
                 <Icon
                   icon={social.icon}
@@ -55,8 +64,8 @@ function ContactMe() {
                 </div>
               </a>
             ))}
-          </div>
-          
+          </motion.div>
+
           {/* Status */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-500/10 text-green-500 border border-green-500/20">
             <span className="relative flex h-2 w-2">
