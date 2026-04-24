@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "slug": "lareactia-blog",
+    "name": "Lareactia Blog",
+    "des": "A modern, full-stack blog application built with Laravel, React and Inertia.js. This project features a seamless Single Page Application (SPA) experience using server-side routing and controllers.",
+    "langs": ["laravel", "react", "inertiajs", "daisy ui"],
+    "img": "/database/storage/lareactia-blog.png",
+    "overview": true,
+    "actions": [
+      {
+        "name": "github",
+        "link": "https://github.com/aung-myint-myat-dev/lareactia-blog"
+      },
+      {
+        "name": "youtube",
+        "link": "https://youtu.be/MRHs91_YKGA"
+      }
+    ],
+    "features": [
+      { "id": 1, "name": "Auth System with 'Remember Me'" },
+      { "id": 2, "name": "Secure Session & Token Management" },
+      { "id": 3, "name": "Full Blog CRUD Operations" },
+      { "id": 4, "name": "Automatic SEO Slug Generation" },
+      { "id": 5, "name": "Image Upload & File Cleanup System" },
+      { "id": 6, "name": "Customizable User Profiles" },
+      { "id": 7, "name": "Social Follow/Unfollow System" },
+      { "id": 8, "name": "Follower Management Dashboard" }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "manual-livewire-auth",
+    "name": "Manual Livewire Auth ",
+    "des": "A deep-dive exploration of authentication fundamentals. This project demonstrates a custom-built auth flow, focusing on secure session handling, JWT implementation, and password hashing without using high-level libraries.",
+    "langs": ["laravel", "livewire", "Ai created ui"],
+    "img": "/database/storage/laravel-livewire-manual-auth.png",
+    "overview": true,
+    "actions": [
+      {
+        "name": "github",
+        "link": "https://github.com/aung-myint-myat-dev/laravel-livewire-manual-auth"
+      }
+    ],
+    "features": [
+      { "id": 1, "name": "Full-Page Components" },
+      { "id": 2, "name": "Secure Password Hashing" },
+      { "id": 3, "name": "Tailwind CSS UI" },
+      { "id": 4, "name": "Remember Me Functionality" },
+      { "id": 5, "name": "Developer-Centric Code" },
+      { "id": 6, "name": "Reusable UI Components" }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "javascript-password-generator",
+    "name": "Password Generator",
+    "des": "A high-utility tool for digital security. It generates cryptographically strong, customizable passwords based on user-defined parameters like length, symbols, and casing, ensuring maximum protection for online accounts.",
+    "langs": ["html", "css", "javascript"],
+    "img": "/database/storage/random-password-generator-javascript.png",
+    "overview": false,
+    "actions": [
+      {
+        "name": "github",
+        "link": "https://github.com/aung-myint-myat-dev/password-generator-javascript"
+      },
+      {
+        "name": "live demo",
+        "link": "https://javascript-random-password-generate.netlify.app/"
+      }
+    ],
+    "features": [
+      { "id": 1, "name": "Customizable Character Complexity" },
+      { "id": 2, "name": "8-Digit Visual Display Slots" },
+      { "id": 3, "name": "One-Click Copy with Status Alerts" },
+      { "id": 4, "name": "Interactive Tactile UI Animations" }
+    ]
+  }
+]
