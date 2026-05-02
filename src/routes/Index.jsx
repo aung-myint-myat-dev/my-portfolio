@@ -5,6 +5,8 @@ import Projects from "../pages/Projects";
 import Skills from "../pages/Skills";
 import ContactMe from "../pages/ContactMe";
 import ProjectDetail from "../pages/ProjectDetail";
+import Blogs from "../pages/Blogs";
+import BlogDetail from "../pages/BlogDetail";
 
 export const router = createBrowserRouter([
     {
@@ -20,6 +22,12 @@ export const router = createBrowserRouter([
             },
             { path: "skills", Component: Skills},
             { path: "contact-me", Component: ContactMe},
+            { path: "blogs",
+              children: [
+                { index: true, Component: Blogs },
+                { path: ":slug", Component: BlogDetail },
+              ]
+            },
         ]
     }
 ])

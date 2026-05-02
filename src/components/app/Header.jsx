@@ -14,6 +14,7 @@ function Header() {
     { name: "Projects", path: "/projects" },
     { name: "Skills", path: "/skills" },
     { name: "Contact me", path: "/contact-me" },
+    { name: "Blogs", path: "/blogs" },
   ];
 
   return (
