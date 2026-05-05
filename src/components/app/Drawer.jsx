@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react'
 import { useDrawer } from '../../context/DrawerContext'
 import { NavLink } from 'react-router';
 import { useTheme } from '../../context/ThemeContext';
-import { HomeIcon, MoonIcon, SunIcon, XCircleIcon, FolderIcon, CodeBracketIcon, LinkIcon } from '@heroicons/react/24/outline';
+import { HomeIcon, MoonIcon, SunIcon, XCircleIcon, FolderIcon, CodeBracketIcon, LinkIcon, BookOpenIcon } from '@heroicons/react/24/outline';
 import Icon from '../icons/Icon';
 import { GitHubIcon, TelegramIcon, ViberIcon, WhatsappIcon } from '../icons/Index';
 
@@ -15,6 +15,7 @@ function Drawer() {
     { name: "Home", path: "/", icon: HomeIcon },
     { name: "Projects", path: "/projects", icon: FolderIcon },
     { name: "Skills", path: "/skills", icon: CodeBracketIcon },
+    { name: "Blogs", path: "/blogs", icon: BookOpenIcon },
     { name: "Contact me", path: "/contact-me", icon: LinkIcon },
   ];
 
