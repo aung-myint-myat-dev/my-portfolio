@@ -9,6 +9,7 @@ function Footer() {
     { name: "Home", path: "/" },
     { name: "Projects", path: "/projects" },
     { name: "Skills", path: "/skills" },
+    { name: "Blogs", path: "/blogs" },
     { name: "Contact me", path: "/contact-me" },
   ];
 

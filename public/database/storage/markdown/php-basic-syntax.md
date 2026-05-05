@@ -21,7 +21,7 @@ echo "ဒါက php code file သီးသန့်ရေးတဲ့အခါ�
 
 ## Escaping from HTML
 
-Opening and closing tags တွေဖြစ်တဲ့ `<?php .... ?>` tags တွေရဲ့ ပြင်ပက ဘယ်အရာကိုမဆို PHP parser က ignored လုပ်ပြီး output တန်းထုတ်ပေး။ ဆိုလိုတာ PHP parser သည် opening and closing tags ထဲက code တွေကိုပဲ php code အဖြစ်မှတ်ယူတာဖြစ်တယ်။ ဒါကြောင့် HTML file ထဲမှာ PHP code တွေကို ဒီလိုရေးသားလို့ရတယ်။
+Opening and closing tags တွေဖြစ်တဲ့ `<?php .... ?>` tags တွေရဲ့ ပြင်ပက ဘယ်အရာကိုမဆို PHP parser က ignored လုပ်ပြီး output တန်းထုတ်ပေးပါတယ်။ ဆိုလိုတာ PHP parser သည် opening and closing tags ထဲက code တွေကိုပဲ php code အဖြစ်မှတ်ယူတာဖြစ်တယ်။ ဒါကြောင့် HTML file ထဲမှာ PHP code တွေကို ဒီလိုရေးသားလို့ရတယ်။
 
 ```php
 <p>This is going to be ignored by PHP and displayed by the browser.</p>
