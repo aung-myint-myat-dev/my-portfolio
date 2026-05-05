@@ -9,7 +9,6 @@ import { dark, atomDark, dracula } from 'react-syntax-highlighter/dist/esm/style
 import { BookOpenIcon, ClockIcon } from '@heroicons/react/24/outline';
 import Icon from '../components/icons/Icon';
 import HeroSection from '../components/app/HeroSection';
-import blogsData from '../../public/database/blogs.json';
 
 const getReadingTime = (content) => {
   if (!content) return "00:00";
@@ -26,14 +25,40 @@ const getReadingTime = (content) => {
 
 const BlogDetail = () => {
   const { slug } = useParams();
+  const [blog, setBlog] = useState(null);
   const [mdContent, setMdContent] = useState('');
   const [loading, setLoading] = useState(false);
   const [readingTime, setReadingTime] = useState("");
   const blogDetailViewRef = useRef(null);
 
-  const blog = useMemo(() => {
-    return blogsData.find((item) => item.slug === slug);
-  }, [slug])
+  // const blog = useMemo(() => {
+  //   return blogsData.find((item) => item.slug === slug);
+  // }, [slug])
+  useEffect(() => {
+    let isMounted = true;
+    if (slug) {
+      const fetchBlog = async () => {
+        try {
+          const res = await fetch('/database/blogs.json');
+          if (!res.ok) throw new Error('Network response was not ok');
+
+          const json = await res.json();
+          const foundBlog = json.find((item) => item.slug === slug);
+
+          if (isMounted) {
+            setBlog(foundBlog || null);
+          }
+        } catch (error) {
+          console.error("Error fetching blog:", error);
+        }
+      };
+
+      fetchBlog();
+    }
+    return () => {
+      isMounted = false;
+    };
+  }, [slug]);
 
   const fetchMarkDown = async () => {
     setLoading(true);
@@ -57,7 +82,7 @@ const BlogDetail = () => {
     if (blog) {
       setTimeout(() => {
         fetchMarkDown();
-      }, 3000);
+      }, 500);
     }
   }, [blog])
 

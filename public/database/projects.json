@@ -1,11 +1,11 @@
 [
   {
     "id": 1,
-    "slug": "lareactia-blog",
-    "name": "Lareactia Blog",
+    "slug": "memo-blog",
+    "name": "Memo Blog",
     "des": "A modern, full-stack blog application built with Laravel, React and Inertia.js. This project features a seamless Single Page Application (SPA) experience using server-side routing and controllers.",
-    "langs": ["laravel", "react", "inertiajs", "daisy ui"],
-    "img": "/database/storage/lareactia-blog.png",
+    "langs": ["laravel", "react", "inertiajs"],
+    "img": "/database/storage/memo-blog.png",
     "overview": true,
     "actions": [
       {
@@ -13,8 +13,8 @@
         "link": "https://github.com/aung-myint-myat-dev/lareactia-blog"
       },
       {
-        "name": "youtube",
-        "link": "https://youtu.be/MRHs91_YKGA"
+        "name": "live demo",
+        "link": "https://https://memo-blog.up.railway.app"
       }
     ],
     "features": [
@@ -24,8 +24,7 @@
       { "id": 4, "name": "Automatic SEO Slug Generation" },
       { "id": 5, "name": "Image Upload & File Cleanup System" },
       { "id": 6, "name": "Customizable User Profiles" },
-      { "id": 7, "name": "Social Follow/Unfollow System" },
-      { "id": 8, "name": "Follower Management Dashboard" }
+      { "id": 7, "name": "Social Follow/Unfollow System" }
     ]
   },
   {

@@ -1,26 +1,11 @@
 [
-  {
-    "id": 1,
-    "name": "PHP Basic Syntax",
-    "des": "PHP ရဲ့ အခြေခံ syntax များအကြောင်း",
-    "slug": "php-basic-syntax",
-    "file": "/database/storage/markdown/php-basic-syntax.md",
-    "img": "/src/assets/skill-svg/php3-svgrepo-com.svg"
-  },
-  {
-    "id": 2,
-    "name": "Js Number ရဲ့ လျှို့ဝှက်ချက်",
-    "des": "Javascript number type ရဲ့ နောက်ကွယ်က ထူးခြားချက်နဲ့ binary များ။",
-    "slug": "js-number",
-    "file": "/database/storage/markdown/js-number.md",
-    "img": "/src/assets/skill-svg/javascript-svgrepo-com.svg"
-  },
-  {
-    "id": 3,
-    "name": "Factory နဲ့ ဒေတာထုပ်မယ်",
-    "des": "Laravel ရဲ့ Factory ကို အသုံးပြုပြီး data တွေထုပ်ကြမယ်။",
-    "slug": "factories-122",
-    "file": "/database/storage/markdown/factories.md",
-    "img": "/src/assets/skill-svg/laravel-2.svg"
-  }
+    {
+        "id": 1,
+        "name": "PHP Basic Syntax",
+        "slug": "php-basic-syntax",
+        "des": "About PHP basic syntax",
+        "img": "/database/storage/markdown/covers/php-basic-syntax.webp",
+        "file": "/database/storage/markdown/php-basic-syntax.md"
+    }
 ]
+

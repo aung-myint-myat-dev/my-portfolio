@@ -1,3 +1,9 @@
+---
+title: "Javascript Number"
+description: "The secret of Javascript Number type"
+author: "Aung Myint Myat"
+---
+
 # Javascript Number
 
 ```javascript

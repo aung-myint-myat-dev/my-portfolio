@@ -17,7 +17,7 @@ function BlogCard({blog}) {
                 <img
                     src={blog.img}
                     alt='alt'
-                    className='w-full h-full object-contain transition-transform duration-700 group-hover:scale-110'
+                    className='w-full h-full object-cover transition-transform duration-700 group-hover:scale-110'
                 />
                 {/* Overlay effect on hover */}
                 <div className="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-200" />
