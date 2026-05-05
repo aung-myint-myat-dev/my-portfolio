@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "name": "PHP Basic Syntax",
+        "slug": "php-basic-syntax",
+        "des": "About PHP basic syntax",
+        "img": "/database/storage/markdown/covers/php-basic-syntax.webp",
+        "file": "/database/storage/markdown/php-basic-syntax.md"
+    }
+]
+

@@ -6,6 +6,8 @@
     --font-nunito: "Nunito", sans-serif;
 }
 
+@plugin "@tailwindcss/typography";
+
 .global-transition {
     transition: all;
     transition-duration: 0.2s;
